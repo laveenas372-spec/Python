@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/laveenas372-spec/Python/tree/main/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/laveenas372-spec/Python/tree/main/1201-ugly-number-iii/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/laveenas372-spec/Python/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/laveenas372-spec/Python/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -431,4 +432,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/laveenas372-spec/Python/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/laveenas372-spec/Python/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
